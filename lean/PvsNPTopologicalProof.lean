@@ -49,7 +49,6 @@ theorem P_neq_NP :
   -- Step 6: Contradiction if P = NP
   intro h_p_eq_np
   have h_contradiction : False := by
-    -- If P = NP, polynomial algorithm for construction contradicts exponential lower bound
     apply contradiction_from_exponential_lower_bound h_construction_lower h_p_eq_np
   contradiction
 
